@@ -1,12 +1,32 @@
-<html lang="en"><head>
-        <title>Hello!</title>
-      
-    </head>
-    <body>
-        <h1>Hello!</h1>
-        <form>
-            <input autofocus="" id="name" placeholder="Number" type="number">
-            <input type="submit" value="send">
-        </form>
-    
-</body></html>
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Převodník teplot</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        input, select, button { font-size: 16px; margin: 5px 0; }
+        #result { margin-top: 12px; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<h1>Převodník teplot</h1>
+
+<label for="number">Zadej číslo:</label><br>
+<input id="number" type="number" placeholder="Zadej hodnotu"><br>
+
+<label for="mode">Směr převodu:</label><br>
+<select id="mode">
+    <option value="FtoC">Fahrenheit → Celsius</option>
+    <option value="CtoF">Celsius → Fahrenheit</option>
+</select><br>
+
+<button id="prevest">Převést</button>
+
+<p id="prevestx"></p>
+
+<script src="script.js"></script>
+</body>
+</html>
+
